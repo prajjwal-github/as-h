@@ -1,0 +1,438 @@
+/* ==========================================================================
+   INNER PAGES STYLES (all pages except index.html)
+   Inherits design tokens from assets/css/style.css.
+   ========================================================================== */
+
+/* 1. PAGE TITLE BANNER */
+.ash-page-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 2.6rem 0 2.15rem;
+  background:
+    radial-gradient(circle at 86% 18%, rgba(251, 191, 36, 0.12), transparent 44%),
+    linear-gradient(125deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 58%, var(--pccoe-navy-royal) 100%);
+  color: #ffffff;
+}
+
+.ash-page-hero::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 4px;
+  background: var(--pccoe-gold-gradient);
+}
+
+.ash-page-hero-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.6rem, 3.2vw, 2.35rem);
+  letter-spacing: -0.02em;
+  margin: 0 0 0.55rem;
+}
+
+.ash-page-hero .breadcrumb { margin: 0; font-size: 0.9rem; }
+.ash-page-hero .breadcrumb-item,
+.ash-page-hero .breadcrumb-item a { color: rgba(255, 255, 255, 0.86); }
+.ash-page-hero .breadcrumb-item a:hover { color: var(--pccoe-gold-bright); }
+.ash-page-hero .breadcrumb-item.active { color: var(--pccoe-gold-bright); font-weight: 600; }
+.ash-page-hero .breadcrumb-item + .breadcrumb-item::before { color: rgba(255, 255, 255, 0.6); }
+
+.ash-page-body { padding: 2.5rem 0 4.25rem; }
+
+/* 2. SIDEBAR NAVIGATION & VIDEO CARD */
+.ash-side-stack {
+  position: sticky;
+  top: 74px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ash-side-nav,
+.ash-video-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: box-shadow var(--transition-normal);
+}
+
+.ash-side-nav:hover,
+.ash-video-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.ash-side-nav-title,
+.ash-video-card-head {
+  background: linear-gradient(90deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 100%);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.94rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.92rem 1.15rem;
+  border-bottom: 3px solid var(--pccoe-gold-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ash-side-nav-title i,
+.ash-video-card-head i { color: var(--pccoe-gold-bright); }
+
+.ash-side-nav-list { list-style: none; margin: 0; padding: 0.4rem 0; }
+
+.ash-side-nav-group {
+  padding: 0.55rem 1.15rem 0.25rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-light);
+  margin-top: 0.25rem;
+}
+
+.ash-side-nav-list a {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  padding: 0.65rem 1.15rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  font-size: 0.9rem;
+  border-left: 3px solid transparent;
+  transition: background var(--transition-fast), color var(--transition-fast), padding-left var(--transition-fast);
+}
+
+.ash-side-nav-list a i { color: var(--pccoe-gold-primary); font-size: 0.78rem; flex-shrink: 0; }
+.ash-side-nav-list a:hover { background: var(--pccoe-navy-wash); color: var(--pccoe-navy); padding-left: 1.35rem; }
+.ash-side-nav-list a.active {
+  background: var(--pccoe-navy-subtle);
+  color: var(--pccoe-navy-darkest);
+  font-weight: 700;
+  border-left-color: var(--pccoe-gold-primary);
+}
+
+.ash-video-card-body { padding: 1rem; }
+.ash-video-card-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.96rem;
+  color: var(--pccoe-navy-darkest);
+  margin: 0.75rem 0 0.25rem;
+}
+.ash-video-card-sub {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+@media (max-width: 991.98px) {
+  .ash-side-stack { position: static; }
+}
+
+/* 3. MODERN CONTENT CARDS & TYPOGRAPHY */
+.ash-content { color: var(--text-secondary); min-width: 0; overflow-wrap: anywhere; }
+.ash-content .footer-section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--text-main);
+  padding: 0.45rem 0;
+}
+.ash-content > .card,
+.ash-content > div > .card { margin-bottom: 1.75rem; }
+
+.ash-content .card {
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  background: var(--bg-surface);
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.ash-content > .card:hover { box-shadow: var(--shadow-md); }
+.ash-content .card .card { box-shadow: var(--shadow-xs); border-radius: var(--radius-md); }
+.ash-content .card .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+
+.ash-content .card-header {
+  background: linear-gradient(90deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 100%);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: 1.04rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 0.95rem 1.35rem;
+  margin: 0;
+  border-bottom: 3px solid var(--pccoe-gold-primary);
+}
+
+.ash-content .card .card .card-header {
+  font-size: 0.94rem;
+  background: var(--pccoe-navy-royal);
+}
+
+.ash-content .card-body { padding: 1.55rem; }
+.ash-content .card-title { color: var(--pccoe-navy-darkest); font-family: var(--font-display); font-weight: 700; }
+.ash-content h2,
+.ash-content h3,
+.ash-content h4,
+.ash-content h5,
+.ash-content h6 { color: var(--pccoe-navy-darkest); }
+.ash-content p,
+.ash-content li { line-height: 1.75; }
+.ash-content a { color: var(--pccoe-navy-royal); }
+.ash-content a:hover { color: var(--pccoe-gold-dark); }
+.text-justify { text-align: justify; }
+.ash-content hr { border-color: var(--border-medium); opacity: 1; }
+.ash-content .list-group-item { border-color: var(--border-light); }
+
+/* 4. TABLES */
+.ash-content .table-responsive {
+  margin-bottom: 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+}
+
+.ash-content .table {
+  margin-bottom: 0;
+  font-size: 0.92rem;
+  vertical-align: middle;
+}
+
+.ash-content .table > thead th,
+.ash-content .table > thead td {
+  background: var(--pccoe-navy-subtle);
+  color: var(--pccoe-navy-darkest);
+  font-weight: 700;
+  border-bottom: 2px solid var(--pccoe-navy-mid);
+}
+
+.ash-content .table > tbody > tr { transition: background var(--transition-fast); }
+.ash-content .table > tbody > tr:hover > * { background: var(--pccoe-navy-wash); }
+.ash-content .table th[scope] { color: var(--pccoe-navy-darkest); width: 32%; }
+
+/* 5. ACCORDIONS, TABS, BUTTONS */
+.ash-content .accordion-item { border-color: var(--border-light); }
+.ash-content .accordion-button {
+  font-weight: 600;
+  color: var(--pccoe-navy-darkest);
+  background: var(--bg-surface);
+  transition: background var(--transition-fast), box-shadow var(--transition-fast), color var(--transition-fast);
+}
+.ash-content .accordion-button::after { transition: transform 0.28s var(--ease-out-expo); }
+.ash-content .accordion-button:not(.collapsed) {
+  background: var(--pccoe-navy-subtle);
+  color: var(--pccoe-navy-darkest);
+  box-shadow: inset 3px 0 0 var(--pccoe-gold-primary);
+}
+.ash-content .accordion-button:focus { box-shadow: 0 0 0 0.2rem rgba(2, 132, 199, 0.25); }
+
+.ash-content .tab-pane.fade { transition: opacity 0.25s ease, transform 0.28s var(--ease-out-expo); }
+.ash-content .tab-pane.fade:not(.show) { transform: translateY(6px); }
+.ash-content .tab-pane.fade.show { transform: none; }
+
+.ash-content .nav-tabs .nav-link,
+.ash-content .nav-pills .nav-link {
+  color: var(--pccoe-navy);
+  font-weight: 600;
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+.ash-content .nav-tabs .nav-link.active,
+.ash-content .nav-pills .nav-link.active {
+  background: var(--pccoe-navy);
+  color: #ffffff;
+}
+
+.ash-content .btn {
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  transition: transform var(--transition-fast), background var(--transition-fast), box-shadow var(--transition-fast);
+}
+.ash-content .btn:hover { transform: translateY(-1px); }
+.ash-content .btn-primary,
+.ash-content .btn-info {
+  background: var(--pccoe-navy);
+  border-color: var(--pccoe-navy);
+  color: #ffffff;
+}
+.ash-content .btn-primary:hover,
+.ash-content .btn-info:hover {
+  background: var(--pccoe-navy-darkest);
+  border-color: var(--pccoe-navy-darkest);
+  color: var(--pccoe-gold-bright);
+}
+
+.btn-ash-doc {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.25rem 0;
+  background: var(--pccoe-gold-gradient);
+  color: var(--pccoe-navy-darkest) !important;
+  font-weight: 700;
+}
+.btn-ash-doc:hover { filter: brightness(0.95); }
+
+/* 6. IMAGES, GALLERIES & FACULTY CARDS */
+.ash-content img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  transition: transform 0.45s var(--ease-out-expo);
+}
+.ash-content .card a img:hover { transform: scale(1.03); }
+
+.ash-faculty-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.ash-filter-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.ash-filter-pill {
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  font-size: 0.83rem;
+  font-weight: 600;
+  border: 1px solid var(--border-medium);
+  color: var(--pccoe-navy-darkest);
+  background: var(--bg-surface);
+  transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+.ash-filter-pill.active,
+.ash-filter-pill:hover {
+  background: var(--pccoe-navy-darkest);
+  color: var(--pccoe-gold-bright);
+  border-color: var(--pccoe-navy-darkest);
+}
+
+.ash-faculty-photo {
+  width: 100%;
+  max-width: 210px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border-light);
+}
+
+/* 7. RESPONSIVE GALLERIES & CAROUSEL CONVERSION (No stretching, no face cropping) */
+.ash-content .carousel {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+  border: 1px solid var(--border-light);
+  background: var(--bg-muted);
+}
+
+.ash-content .carousel-item img {
+  width: 100%;
+  max-height: 480px;
+  object-fit: contain;
+  background: #0b1e36;
+}
+
+.ash-content .carousel-caption-bar {
+  background: var(--pccoe-navy-darkest);
+  color: #ffffff;
+  padding: 0.7rem 1rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-align: center;
+  border-top: 2px solid var(--pccoe-gold-primary);
+}
+
+.ash-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.15rem;
+  margin: 1rem 0;
+}
+
+.ash-gallery-card {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.ash-gallery-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.ash-gallery-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: contain;
+  background: var(--bg-muted);
+  border-radius: 0;
+  padding: 0.35rem;
+}
+
+.ash-gallery-card .ash-gallery-caption {
+  padding: 0.65rem 0.9rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--pccoe-navy-darkest);
+  border-top: 1px solid var(--border-light);
+  text-align: center;
+}
+
+.ash-content .section-heading {
+  font-family: var(--font-display);
+  font-weight: 800;
+  color: var(--pccoe-navy-darkest);
+  border-bottom: 2px solid var(--pccoe-gold-primary);
+  padding-bottom: 0.45rem;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.ash-content .accordion-button:not(.collapsed) {
+  background: var(--pccoe-navy-subtle) !important;
+  color: var(--pccoe-navy-darkest) !important;
+}
+
+.ash-content .table thead tr.bg-info th,
+.ash-content .table thead tr.bg-info td,
+.ash-content .table tr.bg-info th,
+.ash-content .table tr.bg-info td {
+  background: var(--pccoe-navy) !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.adminstaff_card,
+.faculty_card {
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  background: var(--bg-page);
+  margin-bottom: 1.25rem;
+}
+
+.adminstaff_card img,
+.faculty_card img {
+  max-width: 190px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border-light);
+}
+
