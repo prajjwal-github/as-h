@@ -148,6 +148,7 @@
 .ash-content > div > .card { margin-bottom: 1.75rem; }
 
 .ash-content .card {
+  max-width: 100%;
   border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
