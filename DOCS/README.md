@@ -1,6 +1,6 @@
 # Department of Applied Sciences and Humanities — Website (PCCOE Pune)
 
-Static front-end website for the **Department of Applied Sciences and Humanities** (`First Year Engineering`), Pimpri Chinchwad College of Engineering (PCCOE), Nigdi, Pune.
+Static front-end website for the **Department of Applied Sciences and Humanities** (`First Year Engineering`), Pimpri Chinchwad College of Engineering (PCCOE), Nigdi, Pune — redesigned to match the unified PCCOE Mayur department template.
 
 - **Live Site (Netlify):** https://as-h.netlify.app/
 - **GitHub Repository:** https://github.com/prajjwal-github/as-h
@@ -9,93 +9,113 @@ Static front-end website for the **Department of Applied Sciences and Humanities
 
 ---
 
-## 1. Folder Structure
+## 1. Repository & Folder Structure
 
 ```text
 as-h/
-├── index.html                  # Department home page (hero slider, counters, notices, HoD, POs, testimonials)
-├── aboutus.html ... contactus.html  # 67 inner pages at repo root (68 total HTML pages, lowercase filenames)
-├── partials/                   # Reusable HTML fragments loaded by assets/js/components.js
-│   ├── site-header.html        # Top utility strip, PCCOE AS&H brand header, sticky gold-lined navbar & mobile drawer
-│   ├── site-footer.html        # 4-column footer with address, phone/email contacts, campus map embed, legal bar
-│   ├── video-card.html         # Sidebar PCCOE Virtual Tour & quick-links widget
-│   └── sidebar-*.html          # 7 section sidebars (about, people, academics, research, students, exam, featured)
+├── index.html                        # Department home page (7-slide hero, counters, sidebar notices, HoD, flyers, 14 testimonials)
+├── aboutus.html ... wow.html         # 67 inner pages at repo root (68 total HTML pages, lowercase filenames)
+├── partials/                         # 11 reusable HTML fragments injected by assets/js/site-components.js
+│   ├── site-header.html              # Top utility strip (A-/A/A+, High Contrast), PCCOE AS&H brand header, 10-item sticky nav & <1260px mobile drawer
+│   ├── spotlight.html                # Shared Spotlight ticker rendered below header & above page banner on all 68 pages
+│   ├── site-footer.html              # 4-column footer with address, phone/email contacts, campus map embed, legal bar
+│   ├── video-card.html               # Sidebar PCCOE Virtual Tour video & quick links card
+│   └── sidebar-*.html                # 7 section sidebars (about, people, academics, exam, research, students, featured)
 ├── data/
-│   └── faculty-data.js         # Structured JSON-like datasets for 40 faculty (ASH_FACULTY_DATA) & 9 staff (ASH_ADMIN_DATA)
+│   └── faculty-data.js               # Structured datasets for 40 faculty (ASH_FACULTY_DATA) & 9 admin staff (ASH_ADMIN_DATA)
 ├── assets/
 │   ├── css/
-│   │   ├── style.css           # Design tokens (:root CSS variables), header, footer, dropdowns, mobile drawer, utilities
-│   │   ├── home.css            # Home hero carousel, notices ticker, flyers, testimonials carousel
-│   │   └── pages.css           # Inner-page shell, sidebars, accordions, tables, galleries, faculty cards
+│   │   └── style.css                 # Unified Mayur design tokens, responsive layout, nav (<1260px drawer), WCAG AA & high-contrast rules
 │   ├── js/
-│   │   ├── components.js       # Fetches partials/, sets active nav & sidebar links via NAV_ROUTE_ALIASES / PAGE_SIDEBARS
-│   │   └── main.js             # Sticky header, mobile drawer, dropdowns, hero autoplay/swipe, scroll reveals, counters
-│   ├── vendor/                 # Local Bootstrap 5.3 CSS/JS bundle
-│   ├── images/                 # All local webp/jpg/png department, faculty, lab, gallery & Spectrum photos
-│   └── pdf/                    # All 121 local academic, syllabus, exam, newsletter, magazine & notice PDFs
+│   │   ├── site-components.js        # Loads partials/, Spotlight, sidebars, video card, and active nav/sidebar state
+│   │   └── main.js                   # Font-size/contrast toggles, mobile drawer, dropdowns, hero autoplay/swipe, KPI counters, sliders
+│   ├── vendor/                       # Local Bootstrap 5.3 CSS/JS bundle
+│   ├── images/                       # Local webp/jpg/jpeg/png assets in lowercase hyphenated subfolders
+│   └── pdf/                          # Local academic, syllabus, exam, newsletter, magazine & notice PDFs
 ├── DOCS/
-│   ├── README.md               # Project maintenance & deployment documentation
-│   └── ASH-Website-Handover-Document.pdf  # Executive handover brief for department heads
-├── _redirects                  # 125 HTTP 301 redirect rules mapping legacy .php & old URLs to lowercase clean routes
-└── netlify.toml                # Netlify static publish config (publish directory: ".")
+│   ├── README.md                     # Technical maintenance & deployment guide
+│   └── ASH-Website-Handover-Document.pdf  # 2-page handover summary & 7 open department questions
+├── _redirects                        # 772 HTTP 301 redirect rules (125 legacy .php/folder rules + 647 renamed-image rules)
+└── netlify.toml                      # Netlify static publish config (publish directory: ".")
 ```
 
 ---
 
-## 2. How to Run Locally
+## 2. Asset Folder & Naming Rules
 
-Because `assets/js/components.js` loads shared navigation, sidebars, and footer files via `fetch('partials/...')`, opening `.html` files directly with `file://` in a browser will be blocked by CORS. Always serve the folder over HTTP:
+### Asset Folder Rules
+- **All department assets live locally under `assets/`:** Every image and downloadable document used by HTML, partials, CSS, JS, or `data/faculty-data.js` must reside under `assets/images/` or `assets/pdf/` so nothing depends on `fe.pccoepune.com`.
+- **Subfolder organization:** Keep category folders cleanly separated and lowercase:
+  - `assets/images/faculty/` and `assets/images/admin/` for staff portraits
+  - `assets/images/hero/`, `assets/images/flyers/`, `assets/images/facilities/`, `assets/images/events/`, `assets/images/gallery/`, `assets/images/industrial-visit/`, `assets/images/infrastructure/`, `assets/images/notices/`, `assets/images/research-facilities/`, `assets/images/spectrum/`, `assets/images/student-corner/`, `assets/images/studcorner/`, `assets/images/students-parents/`
+  - `assets/pdf/Annual-Magazine/`, `assets/pdf/academics/`, `assets/pdf/syllabus/`, `assets/pdf/examination/`, `assets/pdf/notices/`, `assets/pdf/newswire/`, `assets/pdf/research/`, `assets/pdf/student-corner/`
+- **External links kept external (not assets):** Social links, YouTube embeds, Google Campus Map, Contact Google Form, Google Scholar / LinkedIn / personal faculty sites, Font/CSS CDNs, and the 3 external journal article links on `publication.html` (`ijcrt.org`, `bepls.com`, `combinatorialpress.com`).
 
-### Option A: Python Built-in HTTP Server
+### Naming Rules
+- **Images:** Use **strictly lowercase, hyphen-separated filenames and folders** with no spaces or uppercase letters, keeping the original extension lowercase (`jpg`, `jpeg`, `webp`, `png`). Use zero-padded two-digit sequence suffixes (`-01`, `-02`, ...).
+  - Derive names strictly from existing page headings, captions, or `data/faculty-data.js` records — never invent names or facts.
+  - People photos follow `faculty-<name>.<ext>` or `admin-<name>.<ext>` (e.g., `faculty-dr-leena-sharma.webp`, `admin-mr-bhaskar-awate.webp`).
+  - Hero banners follow `hero-as-h-01.webp`..`07.webp`; uncaptioned gallery sequences follow `<page-or-section>-<NN>.<ext>` (e.g., `chem-01.webp`, `inaug-01.webp`).
+- **PDFs & Videos:** Keep original PDF filenames intact (do not rename PDFs).
+- **Alt Text:** Every `<img>` must have an accurate `alt` taken verbatim from its page card/caption or `data/faculty-data.js` record (people: their name); purely decorative icons (such as link PDF badges and uncaptioned icon graphics on `academics.html`) must use `alt=""`.
+- **Redirects on Rename:** Whenever any image or page path is renamed/moved, append a `301` rule in `_redirects` (if the old path contained spaces, include both `/old%20path` and `"/old path"` rules).
+
+---
+
+## 3. How to Run Locally
+
+Because `assets/js/site-components.js` fetches `partials/*.html` via HTTP, opening `.html` via `file://` is blocked by CORS. Serve the repository root over HTTP:
+
 ```powershell
 cd path\to\as-h
 python -m http.server 8080
 ```
-Then open **http://localhost:8080/** in any browser.
-
-### Option B: VS Code Live Server
-Open the `as-h` folder in VS Code and click **Go Live** (Live Server extension) to preview at `http://127.0.0.1:5500/`.
+Open **http://localhost:8080/** (or use VS Code Live Server at `http://127.0.0.1:5500/`).
 
 ---
 
-## 3. How to Add or Update Content / Pages
+## 4. How to Add an Image, Update Content, or Add a Page
 
-### Updating Faculty or Admin Staff (`data/faculty-data.js`)
-1. Place the portrait image inside `assets/images/faculty/` or `assets/images/admin/`.
-2. Edit [data/faculty-data.js](../data/faculty-data.js) and add or update an entry in `ASH_FACULTY_DATA` or `ASH_ADMIN_DATA`. `people.html` and `admin.html` render accordion profiles and live search dynamically from that file.
+### Adding or Replacing an Image
+1. Save the image under the matching lowercase folder in `assets/images/<section>/` using a lowercase hyphenated filename (e.g. `assets/images/notices/my-new-notice.webp`). Avoid spaces and uppercase letters.
+2. Reference it with a clean relative path (`assets/images/...`) and an `alt` derived verbatim from the heading/caption on the page (`alt=""` if purely decorative).
+3. If replacing an existing tracked image path that external bookmarks may still request, add a `301` redirect in `_redirects`.
 
-### Updating Home Page Notices or Flyers (`index.html`)
-1. Save new notice PDFs/images in `assets/pdf/notices/` or `assets/images/notices/`.
-2. Add a `<li class="notice-item">` entry at the top of `<ul class="notice-list">` in [index.html](../index.html) (or add a flyer card inside `#highlights-flyers`).
+### Updating Faculty / Admin (`data/faculty-data.js`) or Home Notices (`index.html`)
+- **Faculty / Staff:** Save the portrait in `assets/images/faculty/` or `assets/images/admin/` and update `ASH_FACULTY_DATA` or `ASH_ADMIN_DATA` in [data/faculty-data.js](../data/faculty-data.js). `people.html` and `admin.html` render dynamically from that file.
+- **Home Notices / Spotlight:** Update `<ul class="notice-list">` in [index.html](../index.html) and matching items in `partials/spotlight.html` (maintaining duplicate ticker items inside `.spotlight-track` for seamless scrolling).
 
 ### Adding a New Inner Page
-1. Create a lowercase `.html` file at the repository root (copying the shell of an existing inner page such as `aboutus.html`), setting `<nav id="side-menu" data-sidebar="<section>">` (`about`, `people`, `academics`, `research`, `students`, `exam`, or `featured`).
-2. Add the link to the matching `partials/sidebar-<section>.html` file and desktop/mobile menu in `partials/site-header.html`.
-3. Register the route under `PAGE_SIDEBARS` and `NAV_ROUTE_ALIASES` in `assets/js/components.js` so active menu and sidebar states highlight automatically.
-4. If replacing an old `fe.pccoepune.com/*.php` URL, add a `301` line in `_redirects`.
+1. Copy the shell of an existing inner page matching the target section (e.g., [aboutus.html](../aboutus.html) for `about`, [people.html](../people.html) for `people`, [syllabus.html](../syllabus.html) for `academics`) to a **lowercase `.html` file** at the repository root.
+2. Update `<title>`, `<meta name="description">`, the `<section class="page-header-banner">` heading/subtitle/breadcrumb trail, and `<div data-pccoe-sidebar="<section>" data-pccoe-sidebar-mode="partial"></div>`. Keep `<div data-pccoe-header></div>`, `<div data-pccoe-spotlight></div>`, `<div data-pccoe-video></div>`, and `<div data-pccoe-footer></div>` intact so `assets/js/site-components.js` injects them automatically.
+3. Add the link to the corresponding `partials/sidebar-<section>.html` and `partials/site-header.html` navigation menu, keeping all top-level nav items on one desktop row (`1280px+`).
+4. If the filename is a sub-page that should highlight a parent sidebar item (like Spectrum event pages highlighting `spectrum.html`), set `data-pccoe-active="<parent-page>.html"` on `<body>` or `data-pccoe-sidebar`.
+5. If replacing a legacy `.php` URL, add a `301` rule in `_redirects`.
 
 ---
 
-## 4. How to Deploy (Netlify + GitHub)
+## 5. How to Deploy (GitHub + Netlify)
 
-This site is configured for zero-build static deployment on Netlify:
+This site deploys as plain static files with zero build step:
 
-1. Push commits to the `main` branch of `https://github.com/prajjwal-github/as-h`.
-2. In Netlify (**Site configuration -> Build & deploy**):
-   - **Repository:** `prajjwal-github/as-h` (`main`)
-   - **Build command:** *(leave empty)*
-   - **Publish directory:** `.`
-3. Netlify automatically applies `netlify.toml` and all 125 `301` redirect rules in `_redirects` on every push to `main`.
+1. Test locally over HTTP across `360px`, `768px`, and `1440px` viewports.
+2. Commit changes cleanly to `main` (keep `DOCS/` restricted to `DOCS/README.md` and `DOCS/ASH-Website-Handover-Document.pdf`).
+3. Push to `https://github.com/prajjwal-github/as-h`:
+   ```powershell
+   git push origin main
+   ```
+   *(If pushing a large commit or bulk directory rename over HTTPS resets or stalls, pass `-c pack.useSparse=false -c http.version=HTTP/1.1`.)*
+4. Netlify (`https://as-h.netlify.app/`) automatically deploys `main` using `netlify.toml` (`publish = "."`) and applies all `301` rules in `_redirects`.
 
 ---
 
-## 5. Files Over 10 MB Recommended for Compression
+## 6. Files Over 10 MB
 
-The following 4 PDFs from `fe.pccoepune.com` exceed 10 MB (`0` local videos exist; `0` videos exceed 50 MB). Compressing or externally hosting them will improve Git clone speed and user download times:
+The following 4 PDFs copied verbatim from `fe.pccoepune.com` exceed 10 MB (`0` local videos exist):
 
-| File | Current Size | Exact Bytes | Notes |
+| File | Size | Exact Bytes | Notes |
 |---|---:|---:|---|
-| `assets/pdf/newswire/Sem-I-2025-26.pdf` | **69.99 MB** | 73,389,217 | Exceeds GitHub's 50 MB advisory threshold (`GH001`) |
-| `assets/pdf/Annual-Magazine/PCCOE-Annual-Magazine-2024-25.pdf` | **41.14 MB** | 43,139,992 | Verified distinct from 2025–26 (different SHA-256) |
-| `assets/pdf/Annual-Magazine/PCCOE-Annual-Magazine-2025-26.pdf` | **41.14 MB** | 43,133,938 | Verified distinct from 2024–25 (different SHA-256) |
+| `assets/pdf/newswire/Sem-I-2025-26.pdf` | **69.99 MB** | 73,389,217 | Exceeds GitHub 50 MB advisory threshold (`GH001`) |
+| `assets/pdf/Annual-Magazine/PCCOE-Annual-Magazine-2024-25.pdf` | **41.14 MB** | 43,139,992 | Distinct SHA-256 from 2025–26 |
+| `assets/pdf/Annual-Magazine/PCCOE-Annual-Magazine-2025-26.pdf` | **41.14 MB** | 43,133,938 | Distinct SHA-256 from 2024–25 |
 | `assets/pdf/Annual-Magazine/PCCOE-Annual-Magazine-Navrasa-2023-24.pdf` | **32.13 MB** | 33,689,753 | Annual magazine archive |
