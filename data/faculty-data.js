@@ -12,7 +12,7 @@ const ASH_FACULTY_DATA = [
     "experience": "24 Years",
     "aoi": "Linear Algebra & Univariate Calculus, Multivarious Course, Applied Mathematics, Neural Network & Fuzzy Logic Control",
     "email": "leena.sharma@pccoepune.org",
-    "image": "assets/images/ls.webp",
+    "image": "assets/images/faculty/faculty-dr-leena-sharma.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -41,7 +41,7 @@ const ASH_FACULTY_DATA = [
     "experience": "22 Years",
     "aoi": "Organic Chemistry, Water purification",
     "email": "sanjiwani.sonar@pccoepune.org",
-    "image": "assets/images/faculty/sonar.webp",
+    "image": "assets/images/faculty/faculty-dr-sanjivani-sonar.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -58,7 +58,7 @@ const ASH_FACULTY_DATA = [
     "experience": "19 Years",
     "aoi": "Fractional Calculus, Differential Equations, Data Analysis",
     "email": "arif.bagwan@pccoepune.org",
-    "image": "assets/images/faculty/arif-bagwan.JPG",
+    "image": "assets/images/faculty/faculty-dr-arif-bagwan.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -83,7 +83,7 @@ const ASH_FACULTY_DATA = [
     "experience": "23 Years",
     "aoi": "Synthetic organic chemistry, microwave reactions, water remediation, green synthesis",
     "email": "priya.joshi@pccoepune.org",
-    "image": "assets/images/faculty/joshi.webp",
+    "image": "assets/images/faculty/faculty-dr-priya-joshi.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -108,7 +108,7 @@ const ASH_FACULTY_DATA = [
     "experience": "20 Years",
     "aoi": "Material science, Nanoparticles Preparation and Innovative Applications",
     "email": "sonali.kale@pccoepune.org",
-    "image": "assets/images/faculty/sonali-kale.JPG",
+    "image": "assets/images/faculty/faculty-dr-sonali-kale.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -137,7 +137,7 @@ const ASH_FACULTY_DATA = [
     "experience": "18 Years",
     "aoi": "Computational Neuroscience, Data Analysis, Mathematical Modeling, Statistical Analysis, Linear Algebra, Applied Mathematics",
     "email": "ashwini.vaze@pccoepune.org",
-    "image": "assets/images/faculty/ashwini-vaze.JPG",
+    "image": "assets/images/faculty/faculty-dr-ashwini-vaze.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -166,7 +166,7 @@ const ASH_FACULTY_DATA = [
     "experience": "17 Years",
     "aoi": "Rough set theory. Data analysis,Fuzzy Set Theory",
     "email": "minakshi.panchal@pccoepune.org",
-    "image": "assets/images/faculty/minakshi-panchal.JPG",
+    "image": "assets/images/faculty/faculty-dr-minakshi-panchal.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -191,7 +191,7 @@ const ASH_FACULTY_DATA = [
     "experience": "18 Years",
     "aoi": "Differential, Difference, Time Scales Integral Inequalities, Data Analysis",
     "email": "sujata.bhamre@pccoepune.org",
-    "image": "assets/images/faculty/sujata-bhamre.JPG",
+    "image": "assets/images/faculty/faculty-dr-sujata-bhamre.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -212,7 +212,7 @@ const ASH_FACULTY_DATA = [
     "experience": "15 Years",
     "aoi": "Nanomaterial synthesis",
     "email": "falguni.bhavsar@pccoepune.org",
-    "image": "assets/images/faculty/falguni.jpeg",
+    "image": "assets/images/faculty/faculty-dr-falguni-bhavsar-02.jpeg",
     "links": [
       {
         "label": "Personal Website",
@@ -237,7 +237,7 @@ const ASH_FACULTY_DATA = [
     "experience": "16 Years",
     "aoi": "Geometric Functions Theory",
     "email": "sushma.parmar@pccoepune.org",
-    "image": "assets/images/faculty/sushma-parmar.JPG",
+    "image": "assets/images/faculty/faculty-dr-sushma-parmar.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -254,7 +254,7 @@ const ASH_FACULTY_DATA = [
     "experience": "19 Years",
     "aoi": "Materials Science, Superconductivity, Nanoelectromechanical system (NEMS), Qubit , Energy Conversion and Storage Devices",
     "email": "mahadev.kadam@pccoepune.org",
-    "image": "assets/images/faculty/mahadev-kadam.JPG",
+    "image": "assets/images/faculty/faculty-dr-mahadev-kadam.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -275,7 +275,7 @@ const ASH_FACULTY_DATA = [
     "experience": "20 Years",
     "aoi": "Discrete Mathematics, Graph Theory, Hypercubes",
     "email": "shaziya.shaikh@pccoepune.org",
-    "image": "assets/images/faculty/shaziya-shaikh.JPG",
+    "image": "assets/images/faculty/faculty-dr-shaziya-shaikh.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -300,7 +300,7 @@ const ASH_FACULTY_DATA = [
     "experience": "16 Years",
     "aoi": "English Language & Literature, Soft Skills, Life Skills, UHV, Digital Humanities, Indian Knowledge System",
     "email": "sandeep.patil@pccoepune.org",
-    "image": "assets/images/faculty/sandeep-patil.jpeg",
+    "image": "assets/images/faculty/faculty-dr-sandeep-patil.jpeg",
     "links": [
       {
         "label": "Personal Website",
@@ -325,7 +325,7 @@ const ASH_FACULTY_DATA = [
     "experience": "14 Years",
     "aoi": "Magneto Hydrodynamics",
     "email": "neha.sharma@pccoepune.org",
-    "image": "assets/images/faculty/neha-sharma.JPG",
+    "image": "assets/images/faculty/faculty-dr-neha-sharma.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -342,7 +342,7 @@ const ASH_FACULTY_DATA = [
     "experience": "14 Years",
     "aoi": "Complex Analysis, Real Analysis",
     "email": "amruta.patil@pccoepune.org",
-    "image": "assets/images/faculty/amruta-patil.jpg",
+    "image": "assets/images/faculty/faculty-dr-amruta-patil.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -367,7 +367,7 @@ const ASH_FACULTY_DATA = [
     "experience": "15 Years",
     "aoi": "Thin film Nanomaterials synthesis, Characterization and Appplicatons",
     "email": "sandip.jagadale@pccoepune.org",
-    "image": "assets/images/faculty/Jagadale.webp",
+    "image": "assets/images/faculty/faculty-dr-sandip-jagadale.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -392,7 +392,7 @@ const ASH_FACULTY_DATA = [
     "experience": "18 Years",
     "aoi": "Photonics, Energy Conversion, Photoelectrochemical Splitting of Water",
     "email": "mohit.prasad@pccoepune.org",
-    "image": "assets/images/faculty/mohit-prasad.JPG",
+    "image": "assets/images/faculty/faculty-dr-mohit-prasad.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -417,7 +417,7 @@ const ASH_FACULTY_DATA = [
     "experience": "15 Years",
     "aoi": "Organic Synthesis, Chemical Kinetics.",
     "email": "amol.kharche@pccoepune.org",
-    "image": "assets/images/faculty/Kharche.webp",
+    "image": "assets/images/faculty/faculty-dr-amol-kharche.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -442,7 +442,7 @@ const ASH_FACULTY_DATA = [
     "experience": "16 Years",
     "aoi": "Thin film solar cells, Reliability analysis of solar modules / panels.",
     "email": "arun.khalkar@pccoepune.org",
-    "image": "assets/images/faculty/ak.webp",
+    "image": "assets/images/faculty/faculty-dr-arun-khalkar.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -463,7 +463,7 @@ const ASH_FACULTY_DATA = [
     "experience": "12 Years",
     "aoi": "Mathematical Modelling, Spline Curve and Surfaces, Approximation Theory",
     "email": "nishi.gupta@pccoepune.org",
-    "image": "assets/images/faculty/nishi-gupta.JPG",
+    "image": "assets/images/faculty/faculty-dr-nishi-gupta.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -480,7 +480,7 @@ const ASH_FACULTY_DATA = [
     "experience": "16 Years",
     "aoi": "English - Language & Literature Teaching, English Literature, Soft-Skill, Universal Human Values, Life-Skill, Principles of Management & Management Studies. [Core-Supply Chain Management].",
     "email": "brijesh.deshmukh@pccoepune.org",
-    "image": "assets/images/faculty/brijesh-deshmukh.JPG",
+    "image": "assets/images/faculty/faculty-dr-brijesh-deshmukh.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -501,7 +501,7 @@ const ASH_FACULTY_DATA = [
     "experience": "9 Years",
     "aoi": "English Language and Literature, Soft Skills, Cultural Studies, Business Communication, Management and International Business",
     "email": "jayashri.lohar@pccoepune.org",
-    "image": "assets/images/faculty/jayashri-lohar.jpg",
+    "image": "assets/images/faculty/faculty-dr-jayashri-lohar.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -526,7 +526,7 @@ const ASH_FACULTY_DATA = [
     "experience": "11 Years",
     "aoi": "Engilsh Language, Research, Technical Writing, Digital Humanities, Soft Skills, Content Writing",
     "email": "kaustubh.jadhav@pccoepune.org",
-    "image": "assets/images/faculty/kjadhav.webp",
+    "image": "assets/images/faculty/faculty-dr-kaustubh-jadhav.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -551,7 +551,7 @@ const ASH_FACULTY_DATA = [
     "experience": "16 Years",
     "aoi": "Language, Soft skills, Literature",
     "email": "ganesh.mundhe@pccoepune.org",
-    "image": "assets/images/faculty/ganesh-munde.webp",
+    "image": "assets/images/faculty/faculty-dr-ganesh-mundhe.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -576,7 +576,7 @@ const ASH_FACULTY_DATA = [
     "experience": "30 Years",
     "aoi": "Analytical Chemistry",
     "email": "rajendra.jagtap@pccoepune.org",
-    "image": "assets/images/faculty/jagtap.webp",
+    "image": "assets/images/faculty/faculty-mr-rajendra-jagtap.webp",
     "links": []
   },
   {
@@ -588,7 +588,7 @@ const ASH_FACULTY_DATA = [
     "experience": "24 Years",
     "aoi": "Nanotechnology",
     "email": "anjali.sakurkar@pccoepune.org",
-    "image": "assets/images/faculty/anjali-sakurkar.JPG",
+    "image": "assets/images/faculty/faculty-mrs-anjali-sakurkar.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -605,7 +605,7 @@ const ASH_FACULTY_DATA = [
     "experience": "10 Years",
     "aoi": "Fuzzy Algebra, Fuzzy logic, Ring Theory",
     "email": "dinesh.kute@pccoepune.org",
-    "image": "assets/images/faculty/dinesh-kute.JPG",
+    "image": "assets/images/faculty/faculty-mr-dinesh-kute.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -630,7 +630,7 @@ const ASH_FACULTY_DATA = [
     "experience": "15 Years",
     "aoi": "Discerete Mathematics, Graph Theory & Optimization",
     "email": "ganesh.tarte@pccoepune.org",
-    "image": "assets/images/faculty/ganesh-tarte.JPG",
+    "image": "assets/images/faculty/faculty-mr-ganesh-tarte.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -655,7 +655,7 @@ const ASH_FACULTY_DATA = [
     "experience": "18 Years",
     "aoi": "Material Science Supercapacitor",
     "email": "dattatraya.anarse@pccoepune.org",
-    "image": "assets/images/faculty/dattatraya-anarse.jpg",
+    "image": "assets/images/faculty/faculty-mr-dattatraya-anarse.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -680,7 +680,7 @@ const ASH_FACULTY_DATA = [
     "experience": "26 Years",
     "aoi": "German language & literature studies",
     "email": "pooja.potdar@pccoepune.org",
-    "image": "assets/images/faculty/pp.webp",
+    "image": "assets/images/faculty/faculty-mrs-pooja-potdar.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -705,7 +705,7 @@ const ASH_FACULTY_DATA = [
     "experience": "19 Years",
     "aoi": "English Language & Literature, Professional Skills, Life Skills, Universal Human Values, Behaviour Management",
     "email": "manjusha.devkule@pccoepune.org",
-    "image": "assets/images/faculty/ml.webp",
+    "image": "assets/images/faculty/faculty-ms-manjusha-devkule.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -726,7 +726,7 @@ const ASH_FACULTY_DATA = [
     "experience": "9 Years",
     "aoi": "Japanese language",
     "email": "geetanjali.zambre@pccoepune.org",
-    "image": "assets/images/faculty/gz.webp",
+    "image": "assets/images/faculty/faculty-mrs-geetanjali-zambare.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -751,7 +751,7 @@ const ASH_FACULTY_DATA = [
     "experience": "14 Years",
     "aoi": "English Language Teaching,English Language Studies, English Literature, Soft Skills, Life Skills, Universal Human Values, Indian Knowledge System",
     "email": "sachin.shinde@pccoepune.org",
-    "image": "assets/images/faculty/sachin-shinde.jpeg",
+    "image": "assets/images/faculty/faculty-mr-sachin-shinde.jpeg",
     "links": [
       {
         "label": "Personal Website",
@@ -772,7 +772,7 @@ const ASH_FACULTY_DATA = [
     "experience": "13 Years",
     "aoi": "Applied Mathematics, Data Analysis",
     "email": "sanjay.mapari@pccoepune.org",
-    "image": "assets/images/faculty/sanjay-mapari.JPG",
+    "image": "assets/images/faculty/faculty-mr-sanjay-mapari.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -789,7 +789,7 @@ const ASH_FACULTY_DATA = [
     "experience": "17 Years",
     "aoi": "Applied Mathematics, Differential and Integral Equation, Calculus and Transforms,Data Analysis",
     "email": "rajesh.talekar@pccoepune.org",
-    "image": "assets/images/faculty/rajesh-talekar.JPG",
+    "image": "assets/images/faculty/faculty-mr-rajesh-talekar.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -806,7 +806,7 @@ const ASH_FACULTY_DATA = [
     "experience": "6 Years",
     "aoi": "Soft Skills, Indian English Literature, Communication English, Business Storytelling",
     "email": "prajakta.pendam@pccoepune.org",
-    "image": "assets/images/faculty/prajakta-pendam.webp",
+    "image": "assets/images/faculty/faculty-ms-prajakta-pendam.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -827,7 +827,7 @@ const ASH_FACULTY_DATA = [
     "experience": "7 Years",
     "aoi": "Language, Soft skills, Literature, Personality Development",
     "email": "vithika.sidhabhatti@pccoepune.org",
-    "image": "assets/images/faculty/vithika.webp",
+    "image": "assets/images/faculty/faculty-mrs-vithika-sidhabhatti.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -852,7 +852,7 @@ const ASH_FACULTY_DATA = [
     "experience": "3 Years",
     "aoi": "Professional Ethics, Soft skills, Literary Criticism",
     "email": "rebecca.george@pccoepune.org",
-    "image": "assets/images/faculty/rebecca.webp",
+    "image": "assets/images/faculty/faculty-ms-rebecca-george.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -873,7 +873,7 @@ const ASH_FACULTY_DATA = [
     "experience": "8 Years",
     "aoi": "Brand Management and Strategic Marketing, Digital Marketing ,E Commerce & FinTech Applications, Entrepreneurship Development , Business Finance & Innovation Management, Sustainable Marketing & Corporate Social Responsibility",
     "email": "bhausaheb.sanap@pccoepune.org",
-    "image": "assets/images/faculty/sanap.jpg",
+    "image": "assets/images/faculty/faculty-mr-bhausaheb-sanap.jpg",
     "links": [
       {
         "label": "Personal Website",
@@ -894,7 +894,7 @@ const ASH_FACULTY_DATA = [
     "experience": "10 Years",
     "aoi": "English Language & Literature Teaching, Communication Skills, Stylistic Analysis, Proofreading & Editing",
     "email": "",
-    "image": "assets/images/faculty/viveka-godse.jpg",
+    "image": "assets/images/faculty/faculty-ms-viveka-godse.jpg",
     "links": [
       {
         "label": "LinkedIn Profile",
@@ -913,7 +913,7 @@ const ASH_ADMIN_DATA = [
     "experience": "15 Years",
     "aoi": "",
     "email": "bhaskar.awate@pcceopune.org",
-    "image": "assets/images/admin/B.G. Awate.webp",
+    "image": "assets/images/admin/admin-mr-bhaskar-awate.webp",
     "links": []
   },
   {
@@ -925,7 +925,7 @@ const ASH_ADMIN_DATA = [
     "experience": "15 Years",
     "aoi": "",
     "email": "gokul.biradar@pccoepune.org",
-    "image": "assets/images/admin/G.M. Biradar.webp",
+    "image": "assets/images/admin/admin-mr-gokul-biradar.webp",
     "links": []
   },
   {
@@ -937,7 +937,7 @@ const ASH_ADMIN_DATA = [
     "experience": "1 Year",
     "aoi": "",
     "email": "tejas.garade@pccoepune.org",
-    "image": "assets/images/admin/TGarade.webp",
+    "image": "assets/images/admin/admin-mr-tejas-garade.webp",
     "links": []
   },
   {
@@ -949,7 +949,7 @@ const ASH_ADMIN_DATA = [
     "experience": "12+ Years",
     "aoi": "",
     "email": "himani.bhujbal@pccoepune.org",
-    "image": "assets/images/admin/h-s-balwade.jpg",
+    "image": "assets/images/admin/admin-mrs-h-s-balwade.jpg",
     "links": []
   },
   {
@@ -961,7 +961,7 @@ const ASH_ADMIN_DATA = [
     "experience": "13 Years",
     "aoi": "",
     "email": "kiran.landge@pccoepune.org",
-    "image": "assets/images/admin/KBLandge.webp",
+    "image": "assets/images/admin/admin-mr-kiran-landge.webp",
     "links": [
       {
         "label": "Personal Website",
@@ -978,7 +978,7 @@ const ASH_ADMIN_DATA = [
     "experience": "14 Years",
     "aoi": "",
     "email": "nilesh.t.gaikwad@pccoepune.org",
-    "image": "assets/images/admin/N.T. Gaikwad.webp",
+    "image": "assets/images/admin/admin-mr-nilesh-gaikwad.webp",
     "links": []
   },
   {
@@ -990,7 +990,7 @@ const ASH_ADMIN_DATA = [
     "experience": "9 Years",
     "aoi": "",
     "email": "eshwar.borhade@pccoepune.org",
-    "image": "assets/images/admin/I. Borhade.webp",
+    "image": "assets/images/admin/admin-mr-eshwar-borhade.webp",
     "links": []
   },
   {
@@ -1002,7 +1002,7 @@ const ASH_ADMIN_DATA = [
     "experience": "8 Years",
     "aoi": "",
     "email": "sandip.gaware@pccoepune.org",
-    "image": "assets/images/admin/gaware.webp",
+    "image": "assets/images/admin/admin-mr-sandip-gaware.webp",
     "links": []
   },
   {
@@ -1014,7 +1014,7 @@ const ASH_ADMIN_DATA = [
     "experience": "2 Years",
     "aoi": "",
     "email": "madhav.kalbhor@pccoepune.org",
-    "image": "assets/images/admin/mkalbhor.webp",
+    "image": "assets/images/admin/admin-mr-madhav-kalbhor.webp",
     "links": []
   }
 ];
