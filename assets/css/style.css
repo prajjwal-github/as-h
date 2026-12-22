@@ -111,7 +111,7 @@ img {
 }
 
 a {
-  color: var(--pccoe-navy-mid);
+  color: var(--pccoe-navy-royal);
   text-decoration: none;
   transition: all var(--transition-fast);
 }
@@ -6018,6 +6018,10 @@ body.contrast-high {
 
 body.contrast-high .brand-header,
 body.contrast-high .spotlight-wrapper,
+body.contrast-high .info-pane,
+body.contrast-high .pillar-mini-card,
+body.contrast-high .bg-light,
+body.contrast-high .bg-white,
 body.contrast-high .card,
 body.contrast-high .content-card,
 body.contrast-high .content-block-card,
@@ -6065,6 +6069,7 @@ body.contrast-high .breadcrumbs-nav {
   color: #f1f5f9 !important;
 }
 
+body.contrast-high .trust-title,
 body.contrast-high .college-name,
 body.contrast-high h1,
 body.contrast-high h2,
@@ -6086,7 +6091,7 @@ body.contrast-high .faculty-card-desig {
   color: #f1f5f9 !important;
 }
 
-body.contrast-high a:not(.btn):not(.nav-link-btn):not(.glance-btn):not(.list-group-item.active):not(.sidebar-nav-item.active a) {
+body.contrast-high a:not(.btn):not(.nav-link-btn):not(.glance-btn):not(.list-group-item.active) {
   color: #7dd3fc !important;
   text-decoration: underline;
 }
@@ -6099,10 +6104,13 @@ body.contrast-high .glance-btn {
 
 body.contrast-high .list-group-item.active,
 body.contrast-high .sidebar-nav-item.active,
-body.contrast-high .sidebar-nav-item.active a {
+body.contrast-high .sidebar-wrapper .sidebar-card .sidebar-nav-list .sidebar-nav-item.active a,
+body.contrast-high aside .sidebar-card .sidebar-nav-list .sidebar-nav-item.active a {
+  background: #ffe066 !important;
   background-color: #ffe066 !important;
   color: #000000 !important;
   border-color: #ffe066 !important;
+  text-decoration: none !important;
 }
 
 body.contrast-high .list-group-item.active span {
@@ -7012,3 +7020,5 @@ body.contrast-high .notice-badge-new {
   background: #ffe066 !important;
   color: #000000 !important;
 }
+
+.spec-item .badge { font-size: 0.72rem; }
