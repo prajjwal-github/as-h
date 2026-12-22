@@ -3,55 +3,62 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
   <title>Timetable | PCCOE Applied Sciences and Humanities</title>
   <meta name="description" content="First Year Master Time Table — Department of Applied Sciences and Humanities, PCCOE Pune.">
-  <meta name="theme-color" content="#073860">
+  <meta name="theme-color" content="#035a91">
   <link rel="icon" type="image/webp" href="assets/images/PCCOE_icon.webp">
 
   <!-- Fonts and icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
   <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
 
-  <!-- Site styles -->
+  <!-- Shared Design System & Component Styles -->
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-<div id="site-header"></div>
 
-<main id="main-content">
-  <section class="ash-page-hero">
+  <!-- Shared Site Header & Navigation -->
+  <div data-pccoe-header></div>
+
+  <!-- Shared Spotlight Ticker (loaded from partials/spotlight.html via assets/js/site-components.js) -->
+  <div data-pccoe-spotlight></div>
+
+  <!-- Page Header Banner -->
+  <section class="page-header-banner" aria-label="Page Title and Hierarchy">
     <div class="container">
-      <h1 class="ash-page-hero-title">Timetable</h1>
-      <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item">Academics</li>
-          <li class="breadcrumb-item active" aria-current="page">Timetable</li>
-        </ol>
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span>Academics</span>
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        <span class="current-page">Timetable</span>
       </nav>
+      <h1 class="page-title">Timetable</h1>
+      <p class="page-subtitle">Department of Applied Sciences and Humanities, Pimpri Chinchwad College of Engineering (PCCOE), Pune.</p>
     </div>
   </section>
 
-  <section class="ash-page-body">
-    <div class="container">
-      <div class="row g-4">
-        <aside class="col-lg-3">
-          <div class="ash-side-stack">
-            <nav id="side-menu" data-sidebar="academics" aria-label="Section menu"></nav>
-            <div id="video-card"></div>
-          </div>
-        </aside>
+  <!-- Main Content with Sidebar -->
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
 
-        <!-- ===== PAGE CONTENT START ===== -->
-        <div class="col-lg-9 ash-content">
-<div class="card">
-  <h2 class="card-header">Timetable</h2>
+      <aside class="col-lg-3 col-md-4" aria-label="Section Navigation">
+        <div>
+          <div data-pccoe-sidebar="academics" data-pccoe-sidebar-mode="partial"></div>
+          <div data-pccoe-video></div>
+        </div>
+      </aside>
+
+      <!-- ===== PAGE CONTENT START ===== -->
+      <div class="col-lg-9 col-md-8">
+<div class="card shadow-sm border-0 mb-4 overflow-hidden">
+  <h2 class="card-header bg-info text-white text-uppercase py-3 px-4 m-0 h6">Timetable</h2>
   <div class="card-body">
 <p class="text-center m-lg-5"><span class="fw-bold text-primary"> First-year Master Time Table (Academic Year 2025-26, Semester -II) W. E. F. 10/02/2026 </span></p>
 
@@ -64,17 +71,17 @@
 <div class="mb-3"><a href="assets/pdf/Final-Master-Time-Table-2025-26-Sem-1.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ash-doc mb-2"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open PDF in New Tab</a><div class="ratio ratio-4x3 border rounded overflow-hidden"><iframe src="assets/pdf/Final-Master-Time-Table-2025-26-Sem-1.pdf#toolbar=1&navpanes=1&scrollbar=0" title="Document Viewer" loading="lazy"></iframe></div></div>
   </div>
 </div>
-        </div>
-        <!-- ===== PAGE CONTENT END ===== -->
       </div>
+      <!-- ===== PAGE CONTENT END ===== -->
+
     </div>
-  </section>
-</main>
+  </main>
 
-<div id="site-footer"></div>
+  <!-- Shared Master Footer & Back to Top -->
+  <div data-pccoe-footer></div>
 
-<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/components.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
